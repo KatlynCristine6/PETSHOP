@@ -1,0 +1,15 @@
+{
+  "name": "backend--petshop",
+  "version": "1.0.0",
+  "description": "Cadastrar e Registrar os Pets",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "Katlyn Ferreira",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
